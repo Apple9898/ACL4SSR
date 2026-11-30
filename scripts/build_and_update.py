@@ -36,6 +36,68 @@ def fetch_vless_list(sub_url):
     return lines
 
 
+# ============ SG 节点改用 singbox CDN 源 ============
+# 这份订阅只有 SG，走 27 个 Cloudflare CDN 前置域名做入口分散，
+# 解决原先 20 个 SG 节点出口 IP 全指向同一台阿里云 VPS 的问题。
+SG_SUB_URL = "https://singbox.ethw.dpdns.org/sub.txt"
+
+# 白名单：实测 VLESS WS 能返回 204 的入口（2026-11-20 两轮实测）
+# 设置环境变量 SG_HOST_MODE=all 可关闭白名单，改用全部非黑名单入口
+SG_GOOD_HOSTS = {
+    # 新增（服务器 2026-11-20 添加，实测通过）
+    "www.npmjs.com",      # 703 KB/s  最快
+    "pages.dev",          # 359 KB/s
+    "ip.sb",              # 327 KB/s
+    "time.is",            # 285 KB/s
+    # 原有优质入口
+    "singapore.com",      # 353~412 KB/s
+    "cf.0sm.com",         # 160~339 KB/s
+    "icook.tw",           # 319~243 KB/s
+    "cf.877771.xyz",      # 369~238 KB/s
+    "www.visa.com.hk",    # 413~234 KB/s
+    "cfip.1323123.xyz",   # 381~228 KB/s
+    "cdns.doon.eu.org",
+    "cloudflare.182682.xyz",
+    "malaysia.com",
+    "japan.com",
+}
+
+# 黑名单：实测超时或 TLS 失败的入口
+SG_BAD_HOSTS = {
+    "cf.008500.xyz", "cf.090227.xyz", "cf.130519.xyz", "cf.877774.xyz",
+    "cdn.tzpro.xyz", "cnamefuckxxs.yuchen.icu", "cloudflare-ip.mofashi.ltd",
+    "icook.hk", "ip.164746.xyz", "mfa.gov.ua", "saas.sin.fan",
+    "singbox.ethw.dpdns.org", "store.ubi.com", "sub.danfeng.eu.org",
+    "www.visa.co.jp", "www.visa.com.sg", "www.visa.com.tw",
+}
+
+
+def fetch_sg_vless(sg_url):
+    """拉取 SG 订阅，只保留 VLESS 且入口域名在可用名单内的节点"""
+    lines = fetch_vless_list(sg_url)
+    use_whitelist = os.environ.get("SG_HOST_MODE", "whitelist").lower() != "all"
+    kept, seen = [], set()
+    for l in lines:
+        body = l[len("vless://"):]
+        head = body.split("#", 1)[0]
+        if "@" not in head:
+            continue
+        server = head.split("@", 1)[1].split("?")[0].rsplit(":", 1)[0]
+        if use_whitelist:
+            if server not in SG_GOOD_HOSTS:
+                continue
+        else:
+            if server in SG_BAD_HOSTS:
+                continue
+        if server in seen:
+            continue
+        seen.add(server)
+        kept.append(l)
+    return kept
+
+
+
+
 def get_gist_content(token, gist_id, filename):
     req = urllib.request.Request(
         f"https://api.github.com/gists/{gist_id}",
@@ -58,7 +120,7 @@ def update_gist(content, token, gist_id, filename="mihomo_crypto_v3.yaml"):
 
 FALLBACK_GROUPS = [
     ("🚀 节点选择", "https://www.apple.com/library/test/success.html", 300, 150),
-    ("🚀 手动切换", "https://www.apple.com/library/test/success.html", 300, 150),
+    # 注意：「🚀 手动切换」必须保持 select 类型，否则用户手动选的节点会被自动切走
     ("🐟 漏网之鱼", "https://www.apple.com/library/test/success.html", 300, 150),
 ]
 
@@ -115,16 +177,44 @@ def convert_to_fallback(yaml_text):
                 print(f"  转换: {name} -> fallback (url={url}, interval={interval}, tolerance={tolerance})")
                 break
 
+    # 统一把测速间隔拉到 1 小时：5 分钟一轮 × 180+ 个 aiabc 节点会把
+    # Cloudflare 每天 10 万次 Workers 额度打爆（2026-12-01 事故）
+    for g in groups:
+        if isinstance(g, dict) and isinstance(g.get("interval"), int):
+            g["interval"] = 3600
+
     out = _yaml.safe_dump(data, allow_unicode=True, sort_keys=False, default_flow_style=False)
     return out
 
 
 def build_32(sub_url):
     """复用 build_config 的 32 分组构建, 返回 YAML 文本"""
+    # 1) 旧订阅：取 SG 以外的所有地区节点
     lines = fetch_vless_list(sub_url)
+    non_sg = []
+    for l in lines:
+        name = ""
+        if "#" in l:
+            name = l.split("#", 1)[1]
+        if re.match(r"^[Ss][Gg]\b", name.strip()):
+            continue
+        non_sg.append(l)
+    print(f"旧订阅: {len(lines)} 条，其中非 SG {len(non_sg)} 条")
+
+    # 2) 新订阅：SG 专用（singbox CDN 多入口）
+    try:
+        sg_lines = fetch_sg_vless(SG_SUB_URL)
+        print(f"新 SG 源: {len(sg_lines)} 条可用入口")
+    except Exception as e:
+        print(f"⚠️ 新 SG 源拉取失败({e})，回退使用旧订阅中的 SG 节点")
+        sg_lines = [l for l in lines if l not in non_sg]
+
+    merged = non_sg + sg_lines
+    print(f"合并后共 {len(merged)} 条节点")
+
     # 写入 build_config 期望的 mynodes.txt
     with open("mynodes.txt", "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
+        f.write("\n".join(merged) + "\n")
     # 调用 build_config.main 的构建本体（会写 mihomo_crypto.yaml）
     bc.main()
     with open("mihomo_crypto.yaml", "r", encoding="utf-8") as f:
