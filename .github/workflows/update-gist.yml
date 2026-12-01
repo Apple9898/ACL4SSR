@@ -28,6 +28,9 @@ jobs:
         env:
           SUB_URL: ${{ secrets.SUB_URL }}
           GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          SG_UUID: ${{ secrets.SG_UUID }}
+          SG_SNI: ${{ secrets.SG_SNI }}
+          SG_PATH: ${{ secrets.SG_PATH }}
           GIST_ID: ${{ secrets.GIST_ID }}
         run: |
           python scripts/build_and_update.py

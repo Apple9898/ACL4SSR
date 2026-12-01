@@ -17,6 +17,7 @@ import base64
 import json
 import urllib.request
 import urllib.error
+import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_config as bc  # 复用 32 分组构建逻辑
@@ -72,27 +73,36 @@ SG_BAD_HOSTS = {
 }
 
 
-def fetch_sg_vless(sg_url):
-    """拉取 SG 订阅，只保留 VLESS 且入口域名在可用名单内的节点"""
-    lines = fetch_vless_list(sg_url)
-    use_whitelist = os.environ.get("SG_HOST_MODE", "whitelist").lower() != "all"
+SG_ADDR_URL = "https://pub-6319edb38e52479c99bc010cfb3a6523.r2.dev/addressesapi.txt"
+
+
+def fetch_sg_vless(sg_url=None):
+    """SG 节点改用扫描产物的优选 IP，节点参数由 Secret 提供（不再依赖 Worker 的 LINK）"""
+    uuid = os.environ.get("SG_UUID", "")
+    sni = os.environ.get("SG_SNI", "")
+    path = os.environ.get("SG_PATH", "")
+    if not (uuid and sni and path):
+        raise RuntimeError("缺少 SG_UUID / SG_SNI / SG_PATH")
+
+    req = urllib.request.Request(SG_ADDR_URL, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        txt = resp.read().decode("utf-8", "replace")
+
+    quoted = urllib.parse.quote(path, safe="")
     kept, seen = [], set()
-    for l in lines:
-        body = l[len("vless://"):]
-        head = body.split("#", 1)[0]
-        if "@" not in head:
+    for line in txt.splitlines():
+        if "#SG" not in line:
             continue
-        server = head.split("@", 1)[1].split("?")[0].rsplit(":", 1)[0]
-        if use_whitelist:
-            if server not in SG_GOOD_HOSTS:
-                continue
-        else:
-            if server in SG_BAD_HOSTS:
-                continue
-        if server in seen:
+        addr = line.split("#", 1)[0].strip()
+        if not addr or addr in seen:
             continue
-        seen.add(server)
-        kept.append(l)
+        seen.add(addr)
+        host, _, port = addr.partition(":")
+        kept.append(
+            "vless://%s@%s:%s?encryption=none&security=tls&sni=%s&type=ws&host=%s&path=%s#SG"
+            % (uuid, host, port or "443", sni, sni, quoted))
+    if not kept:
+        raise RuntimeError("扫描产物中暂无 SG 条目（等下一轮扫描）")
     return kept
 
 
