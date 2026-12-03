@@ -15,20 +15,6 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇭🇰 HK 2
   type: vless
-  server: 45.136.12.128
-  port: 8443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 3
-  type: vless
   server: 122.10.119.252
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
@@ -41,161 +27,7 @@ proxies:
     path: /?ed=2560
     headers:
       Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 4
-  type: vless
-  server: 45.152.65.100
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 5
-  type: vless
-  server: 149.104.26.89
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 6
-  type: vless
-  server: 38.55.198.250
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 7
-  type: vless
-  server: 38.55.192.169
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 8
-  type: vless
-  server: 149.104.27.213
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 9
-  type: vless
-  server: 149.104.6.15
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 10
-  type: vless
-  server: 149.104.28.62
-  port: 8443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 11
-  type: vless
-  server: 193.134.209.165
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 12
-  type: vless
-  server: 38.190.210.250
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 13
-  type: vless
-  server: 149.104.29.188
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 14
-  type: vless
-  server: 38.207.177.204
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇭🇰 HK 15
+- name: 🇭🇰 HK 3
   type: vless
   server: 103.143.81.222
   port: 2053
@@ -209,10 +41,178 @@ proxies:
     path: /?ed=2560
     headers:
       Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 4
+  type: vless
+  server: 103.143.81.178
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 5
+  type: vless
+  server: 219.76.13.181
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 6
+  type: vless
+  server: 219.76.13.169
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 7
+  type: vless
+  server: 219.76.13.167
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 8
+  type: vless
+  server: 219.76.13.166
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 9
+  type: vless
+  server: 219.76.13.177
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 10
+  type: vless
+  server: 104.18.30.17
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 11
+  type: vless
+  server: 104.18.30.194
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 12
+  type: vless
+  server: 172.67.205.77
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 13
+  type: vless
+  server: 104.26.2.137
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 14
+  type: vless
+  server: 172.67.73.10
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇭🇰 HK 15
+  type: vless
+  server: 162.159.154.166
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
 - name: 🇭🇰 HK 16
   type: vless
-  server: 43.129.80.179
-  port: 8443
+  server: 104.18.27.234
+  port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
   tls: true
@@ -225,7 +225,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇭🇰 HK 17
   type: vless
-  server: 172.67.67.180
+  server: 104.21.41.65
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -239,7 +239,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇭🇰 HK 18
   type: vless
-  server: 104.21.35.43
+  server: 104.18.26.117
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -253,7 +253,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇭🇰 HK 19
   type: vless
-  server: 104.20.30.192
+  server: 104.26.6.235
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -267,7 +267,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇭🇰 HK 20
   type: vless
-  server: 104.26.10.122
+  server: 104.26.12.29
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -309,7 +309,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇹🇼 TW 3
   type: vless
-  server: 166.0.199.127
+  server: 85.237.207.141
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -323,7 +323,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇹🇼 TW 4
   type: vless
-  server: 85.237.207.141
+  server: 85.237.206.7
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -337,7 +337,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇹🇼 TW 5
   type: vless
-  server: 213.210.4.46
+  server: 154.40.60.61
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -351,7 +351,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇹🇼 TW 6
   type: vless
-  server: 154.40.60.61
+  server: 69.8.139.91
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -365,7 +365,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇹🇼 TW 7
   type: vless
-  server: 69.8.139.91
+  server: 188.253.6.249
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -379,7 +379,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇹🇼 TW 8
   type: vless
-  server: 188.253.6.249
+  server: 45.207.158.129
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -407,21 +407,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇹🇼 TW 10
   type: vless
-  server: 85.237.206.7
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇹🇼 TW 11
-  type: vless
-  server: 45.207.158.129
+  server: 213.210.4.46
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -435,7 +421,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP
   type: vless
-  server: 140.235.37.72
+  server: 60.130.209.253
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -449,7 +435,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 2
   type: vless
-  server: 126.217.78.118
+  server: 177.2.187.28
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -463,7 +449,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 3
   type: vless
-  server: 177.2.187.28
+  server: 103.238.129.130
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -477,7 +463,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 4
   type: vless
-  server: 216.23.84.115
+  server: 45.192.201.140
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -491,7 +477,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 5
   type: vless
-  server: 147.79.20.177
+  server: 200.180.163.38
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -505,7 +491,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 6
   type: vless
-  server: 14.137.235.154
+  server: 45.192.206.101
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -519,7 +505,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 7
   type: vless
-  server: 141.98.197.42
+  server: 216.23.84.115
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -533,7 +519,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 8
   type: vless
-  server: 178.239.117.24
+  server: 109.107.140.90
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -547,7 +533,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 9
   type: vless
-  server: 45.192.206.158
+  server: 45.192.206.218
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -561,7 +547,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 10
   type: vless
-  server: 193.111.30.37
+  server: 131.143.214.224
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -575,7 +561,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 11
   type: vless
-  server: 45.78.58.239
+  server: 13.193.106.143
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -589,7 +575,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 12
   type: vless
-  server: 103.238.129.130
+  server: 13.115.139.162
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -603,7 +589,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 13
   type: vless
-  server: 13.115.139.162
+  server: 3.112.67.101
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -617,7 +603,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 14
   type: vless
-  server: 45.66.216.47
+  server: 13.230.247.88
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -631,7 +617,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 15
   type: vless
-  server: 109.107.140.90
+  server: 35.78.243.103
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -645,7 +631,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 16
   type: vless
-  server: 175.41.232.194
+  server: 14.137.235.154
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -659,7 +645,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 17
   type: vless
-  server: 13.196.179.169
+  server: 175.41.232.194
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -673,7 +659,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 18
   type: vless
-  server: 57.182.89.177
+  server: 35.74.79.196
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -687,7 +673,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 19
   type: vless
-  server: 35.78.243.103
+  server: 45.192.206.158
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -701,7 +687,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇯🇵 JP 20
   type: vless
-  server: 200.180.163.38
+  server: 13.231.221.179
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -729,7 +715,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 2
   type: vless
-  server: 47.57.181.17
+  server: 104.17.141.20
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -743,7 +729,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 3
   type: vless
-  server: 31.58.87.64
+  server: 104.17.156.31
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -757,7 +743,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 4
   type: vless
-  server: 104.17.137.37
+  server: 198.41.213.63
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -771,7 +757,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 5
   type: vless
-  server: 104.17.153.251
+  server: 104.17.154.107
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -785,7 +771,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 6
   type: vless
-  server: 104.17.138.16
+  server: 104.17.159.67
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -799,7 +785,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 7
   type: vless
-  server: 104.17.129.137
+  server: 104.17.128.84
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -813,7 +799,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 8
   type: vless
-  server: 31.57.47.19
+  server: 104.17.128.214
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -827,7 +813,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 9
   type: vless
-  server: 104.17.147.225
+  server: 31.59.136.122
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -841,7 +827,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 10
   type: vless
-  server: 154.9.243.154
+  server: 104.17.133.2
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -855,7 +841,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 11
   type: vless
-  server: 77.73.8.67
+  server: 104.17.138.147
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -869,7 +855,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 12
   type: vless
-  server: 104.17.155.97
+  server: 104.17.152.95
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -883,7 +869,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 13
   type: vless
-  server: 104.17.139.110
+  server: 104.17.147.51
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -897,8 +883,8 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 14
   type: vless
-  server: 31.57.47.178
-  port: 8443
+  server: 104.17.140.108
+  port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
   tls: true
@@ -911,8 +897,8 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 15
   type: vless
-  server: 104.17.145.244
-  port: 443
+  server: 23.177.184.192
+  port: 8443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
   tls: true
@@ -925,7 +911,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 16
   type: vless
-  server: 192.6.161.16
+  server: 104.17.151.136
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -939,7 +925,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 17
   type: vless
-  server: 144.225.246.15
+  server: 104.17.144.50
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -953,8 +939,8 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 18
   type: vless
-  server: 104.17.148.194
-  port: 443
+  server: 23.172.217.61
+  port: 8443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
   tls: true
@@ -967,7 +953,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 19
   type: vless
-  server: 104.17.146.25
+  server: 104.17.155.122
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -981,7 +967,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇺🇸 US 20
   type: vless
-  server: 188.255.156.202
+  server: 23.225.58.246
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -995,7 +981,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇰🇷 KR
   type: vless
-  server: 54.116.249.102
+  server: 123.111.169.70
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -1009,7 +995,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇰🇷 KR 2
   type: vless
-  server: 140.245.70.145
+  server: 54.116.249.102
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -1023,7 +1009,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇰🇷 KR 3
   type: vless
-  server: 140.245.65.122
+  server: 193.122.115.184
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -1037,76 +1023,6 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇰🇷 KR 4
   type: vless
-  server: 168.107.40.4
-  port: 8443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 5
-  type: vless
-  server: 152.67.210.234
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 6
-  type: vless
-  server: 43.155.221.27
-  port: 8443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 7
-  type: vless
-  server: 193.122.119.241
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 8
-  type: vless
-  server: 152.70.253.44
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 9
-  type: vless
   server: 132.145.81.117
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
@@ -1119,77 +1035,7 @@ proxies:
     path: /?ed=2560
     headers:
       Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 10
-  type: vless
-  server: 131.186.25.156
-  port: 2087
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 11
-  type: vless
-  server: 64.110.70.64
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 12
-  type: vless
-  server: 146.56.187.1
-  port: 8443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 13
-  type: vless
-  server: 64.110.82.71
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 14
-  type: vless
-  server: 193.122.115.184
-  port: 443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 15
+- name: 🇰🇷 KR 5
   type: vless
   server: 146.56.188.74
   port: 443
@@ -1203,7 +1049,35 @@ proxies:
     path: /?ed=2560
     headers:
       Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 16
+- name: 🇰🇷 KR 6
+  type: vless
+  server: 152.70.253.44
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇰🇷 KR 7
+  type: vless
+  server: 152.70.253.84
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇰🇷 KR 8
   type: vless
   server: 161.118.153.136
   port: 443
@@ -1217,9 +1091,121 @@ proxies:
     path: /?ed=2560
     headers:
       Host: aiabc.aixxxx.dpdns.org
+- name: 🇰🇷 KR 9
+  type: vless
+  server: 64.110.70.64
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇰🇷 KR 10
+  type: vless
+  server: 193.122.119.241
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇰🇷 KR 11
+  type: vless
+  server: 64.110.82.71
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇰🇷 KR 12
+  type: vless
+  server: 64.176.230.50
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇰🇷 KR 13
+  type: vless
+  server: 141.164.44.60
+  port: 2053
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇰🇷 KR 14
+  type: vless
+  server: 158.247.220.241
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇰🇷 KR 15
+  type: vless
+  server: 168.107.40.4
+  port: 8443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
+- name: 🇰🇷 KR 16
+  type: vless
+  server: 140.245.65.122
+  port: 443
+  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
+  udp: true
+  tls: true
+  servername: aiabc.aixxxx.dpdns.org
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: aiabc.aixxxx.dpdns.org
 - name: 🇰🇷 KR 17
   type: vless
-  server: 131.186.16.166
+  server: 140.245.70.145
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -1233,7 +1219,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇰🇷 KR 18
   type: vless
-  server: 146.56.151.92
+  server: 152.67.210.234
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -1247,21 +1233,7 @@ proxies:
       Host: aiabc.aixxxx.dpdns.org
 - name: 🇰🇷 KR 19
   type: vless
-  server: 152.70.237.30
-  port: 8443
-  uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
-  udp: true
-  tls: true
-  servername: aiabc.aixxxx.dpdns.org
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: aiabc.aixxxx.dpdns.org
-- name: 🇰🇷 KR 20
-  type: vless
-  server: 43.164.132.109
+  server: 130.94.29.155
   port: 443
   uuid: 1851a8e8-c34f-499f-b4fc-d8d2a8e11080
   udp: true
@@ -1289,8 +1261,8 @@ proxies:
       Host: singbox.ethw.dpdns.org
 - name: 🇸🇬 SG 2
   type: vless
-  server: 47.131.106.251
-  port: 443
+  server: 96.9.210.191
+  port: 2053
   uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
   udp: true
   tls: true
@@ -1317,20 +1289,6 @@ proxies:
       Host: singbox.ethw.dpdns.org
 - name: 🇸🇬 SG 4
   type: vless
-  server: 177.5.66.59
-  port: 443
-  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
-  udp: true
-  tls: true
-  servername: singbox.ethw.dpdns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-90da65f9
-    headers:
-      Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 5
-  type: vless
   server: 103.167.151.85
   port: 8443
   uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
@@ -1343,7 +1301,7 @@ proxies:
     path: /vl-90da65f9
     headers:
       Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 6
+- name: 🇸🇬 SG 5
   type: vless
   server: 152.175.67.17
   port: 443
@@ -1357,133 +1315,7 @@ proxies:
     path: /vl-90da65f9
     headers:
       Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 7
-  type: vless
-  server: 64.69.24.20
-  port: 443
-  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
-  udp: true
-  tls: true
-  servername: singbox.ethw.dpdns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-90da65f9
-    headers:
-      Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 8
-  type: vless
-  server: 139.180.220.87
-  port: 443
-  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
-  udp: true
-  tls: true
-  servername: singbox.ethw.dpdns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-90da65f9
-    headers:
-      Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 9
-  type: vless
-  server: 45.32.123.57
-  port: 443
-  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
-  udp: true
-  tls: true
-  servername: singbox.ethw.dpdns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-90da65f9
-    headers:
-      Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 10
-  type: vless
-  server: 43.160.239.192
-  port: 443
-  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
-  udp: true
-  tls: true
-  servername: singbox.ethw.dpdns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-90da65f9
-    headers:
-      Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 11
-  type: vless
-  server: 207.148.73.18
-  port: 443
-  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
-  udp: true
-  tls: true
-  servername: singbox.ethw.dpdns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-90da65f9
-    headers:
-      Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 12
-  type: vless
-  server: 139.180.159.58
-  port: 443
-  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
-  udp: true
-  tls: true
-  servername: singbox.ethw.dpdns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-90da65f9
-    headers:
-      Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 13
-  type: vless
-  server: 139.180.152.37
-  port: 443
-  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
-  udp: true
-  tls: true
-  servername: singbox.ethw.dpdns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-90da65f9
-    headers:
-      Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 14
-  type: vless
-  server: 45.77.243.66
-  port: 443
-  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
-  udp: true
-  tls: true
-  servername: singbox.ethw.dpdns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-90da65f9
-    headers:
-      Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 15
-  type: vless
-  server: 149.118.48.187
-  port: 443
-  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
-  udp: true
-  tls: true
-  servername: singbox.ethw.dpdns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-90da65f9
-    headers:
-      Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 16
+- name: 🇸🇬 SG 6
   type: vless
   server: 66.42.61.215
   port: 443
@@ -1497,9 +1329,9 @@ proxies:
     path: /vl-90da65f9
     headers:
       Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 17
+- name: 🇸🇬 SG 7
   type: vless
-  server: 139.180.145.3
+  server: 64.69.24.21
   port: 443
   uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
   udp: true
@@ -1511,21 +1343,7 @@ proxies:
     path: /vl-90da65f9
     headers:
       Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 18
-  type: vless
-  server: 43.170.38.62
-  port: 443
-  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
-  udp: true
-  tls: true
-  servername: singbox.ethw.dpdns.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-90da65f9
-    headers:
-      Host: singbox.ethw.dpdns.org
-- name: 🇸🇬 SG 19
+- name: 🇸🇬 SG 8
   type: vless
   server: 45.77.32.75
   port: 443
@@ -1539,9 +1357,163 @@ proxies:
     path: /vl-90da65f9
     headers:
       Host: singbox.ethw.dpdns.org
+- name: 🇸🇬 SG 9
+  type: vless
+  server: 43.160.254.163
+  port: 443
+  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
+  udp: true
+  tls: true
+  servername: singbox.ethw.dpdns.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl-90da65f9
+    headers:
+      Host: singbox.ethw.dpdns.org
+- name: 🇸🇬 SG 10
+  type: vless
+  server: 45.77.33.228
+  port: 443
+  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
+  udp: true
+  tls: true
+  servername: singbox.ethw.dpdns.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl-90da65f9
+    headers:
+      Host: singbox.ethw.dpdns.org
+- name: 🇸🇬 SG 11
+  type: vless
+  server: 139.180.135.10
+  port: 443
+  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
+  udp: true
+  tls: true
+  servername: singbox.ethw.dpdns.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl-90da65f9
+    headers:
+      Host: singbox.ethw.dpdns.org
+- name: 🇸🇬 SG 12
+  type: vless
+  server: 207.148.120.87
+  port: 443
+  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
+  udp: true
+  tls: true
+  servername: singbox.ethw.dpdns.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl-90da65f9
+    headers:
+      Host: singbox.ethw.dpdns.org
+- name: 🇸🇬 SG 13
+  type: vless
+  server: 207.148.73.18
+  port: 443
+  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
+  udp: true
+  tls: true
+  servername: singbox.ethw.dpdns.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl-90da65f9
+    headers:
+      Host: singbox.ethw.dpdns.org
+- name: 🇸🇬 SG 14
+  type: vless
+  server: 45.76.178.112
+  port: 443
+  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
+  udp: true
+  tls: true
+  servername: singbox.ethw.dpdns.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl-90da65f9
+    headers:
+      Host: singbox.ethw.dpdns.org
+- name: 🇸🇬 SG 15
+  type: vless
+  server: 149.28.150.210
+  port: 443
+  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
+  udp: true
+  tls: true
+  servername: singbox.ethw.dpdns.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl-90da65f9
+    headers:
+      Host: singbox.ethw.dpdns.org
+- name: 🇸🇬 SG 16
+  type: vless
+  server: 216.195.195.205
+  port: 443
+  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
+  udp: true
+  tls: true
+  servername: singbox.ethw.dpdns.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl-90da65f9
+    headers:
+      Host: singbox.ethw.dpdns.org
+- name: 🇸🇬 SG 17
+  type: vless
+  server: 149.28.139.185
+  port: 443
+  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
+  udp: true
+  tls: true
+  servername: singbox.ethw.dpdns.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl-90da65f9
+    headers:
+      Host: singbox.ethw.dpdns.org
+- name: 🇸🇬 SG 18
+  type: vless
+  server: 149.28.148.20
+  port: 443
+  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
+  udp: true
+  tls: true
+  servername: singbox.ethw.dpdns.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl-90da65f9
+    headers:
+      Host: singbox.ethw.dpdns.org
+- name: 🇸🇬 SG 19
+  type: vless
+  server: 139.180.154.75
+  port: 443
+  uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
+  udp: true
+  tls: true
+  servername: singbox.ethw.dpdns.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl-90da65f9
+    headers:
+      Host: singbox.ethw.dpdns.org
 - name: 🇸🇬 SG 20
   type: vless
-  server: 139.180.187.152
+  server: 45.77.243.66
   port: 443
   uuid: 90da65f9-5892-4eac-b55c-486e0a536b59
   udp: true
