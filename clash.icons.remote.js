@@ -20,6 +20,7 @@ function main(config, profileName) {
     "🔯 故障转移": "qure_ULB.png",
     "🔮 负载均衡": "qure_Round_Robin.png",
     "💰 数字货币": "btc.png",
+    "💰 加密货币": "btc.png",
     "🤖 Ai平台": "qure_AI.png",
     "🤖 Claude": "sins_Claude.png",
     "🤖 OpenAI": "mini_OpenAI.png",
