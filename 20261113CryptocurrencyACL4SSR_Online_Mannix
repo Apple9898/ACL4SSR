@@ -163,7 +163,12 @@ ruleset=💰 加密货币,[]DOMAIN-SUFFIX,coinmarketcap.com
 ruleset=💰 加密货币,[]DOMAIN-SUFFIX,bitcointalk.org
 ; ===== BTCC =====
 ruleset=💰 加密货币,[]DOMAIN-SUFFIX,btcc.com
+
 ruleset=💰 加密货币,[]DOMAIN-KEYWORD,btcc
+
+; ===== AiCoin =====
+ruleset=💰 加密货币,[]DOMAIN-SUFFIX,aicoin.com
+ruleset=💰 加密货币,[]DOMAIN-SUFFIX,aicoin.cc
 
 ruleset=🚀 节点选择,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyGFWlist.list
 ruleset=🎯 全球直连,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list
