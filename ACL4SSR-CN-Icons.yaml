@@ -50,6 +50,34 @@ proxy-groups:
       - 🇰🇷 韩国节点
       - 🚀 手动切换
       - DIRECT
+  - name: Muse
+    icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Muse.png
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - ♻️ 自动选择
+      - 🇸🇬 狮城节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 💰 加密货币
+    icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/btc.png
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - ♻️ 自动选择
+      - 🇸🇬 狮城节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+      - DIRECT
   - name: 📹 油管视频
     icon: https://testingcf.jsdelivr.net/gh/Orz-3/mini@master/Color/YouTube.png
     type: select
@@ -534,6 +562,90 @@ rules:
   - "RULE-SET,Bilibili,📺 哔哩哔哩"
   - "RULE-SET,ChinaMedia,🌏 国内媒体"
   - "RULE-SET,ProxyMedia,🌍 国外媒体"
+  # ===== Muse（Meta AI，官网 muse.ai） =====
+  - "DOMAIN-SUFFIX,muse.ai,Muse"
+  # ===== 加密货币 / 交易所 / 钱包 =====
+  - "DOMAIN-SUFFIX,binance.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,binance.us,💰 加密货币"
+  - "DOMAIN-SUFFIX,binance.org,💰 加密货币"
+  - "DOMAIN-SUFFIX,binancezh.cc,💰 加密货币"
+  - "DOMAIN-SUFFIX,bnappzh.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bnappzh.co,💰 加密货币"
+  - "DOMAIN-SUFFIX,bnbstatic.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bntrace.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,okx.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,okex.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bybit.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bybit.me,💰 加密货币"
+  - "DOMAIN-SUFFIX,bybit.uk,💰 加密货币"
+  - "DOMAIN-SUFFIX,gate.io,💰 加密货币"
+  - "DOMAIN-SUFFIX,coinbase.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,coinbase.us,💰 加密货币"
+  - "DOMAIN-SUFFIX,kraken.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,kucoin.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitfinex.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitstamp.net,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitmex.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,htx.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,htx.me,💰 加密货币"
+  - "DOMAIN-SUFFIX,huobi.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,huobi.me,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitget.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitget.global,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitget.im,💰 加密货币"
+  - "DOMAIN-SUFFIX,mexc.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,mexc.global,💰 加密货币"
+  - "DOMAIN-SUFFIX,mexc.io,💰 加密货币"
+  - "DOMAIN-SUFFIX,bingx.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bingx.net,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitmart.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,phemex.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,deribit.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,crypto.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitflyer.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitbank.cc,💰 加密货币"
+  - "DOMAIN-SUFFIX,coincheck.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,upbit.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bithumb.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,korbit.co.kr,💰 加密货币"
+  - "DOMAIN-SUFFIX,coinone.co.kr,💰 加密货币"
+  - "DOMAIN-SUFFIX,zb.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,aex.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bibox.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,liquid.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,poloniex.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,ftx.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,okcoin.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,coinw.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,lbank.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,xt.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,woo.network,💰 加密货币"
+  - "DOMAIN-SUFFIX,dydx.exchange,💰 加密货币"
+  - "DOMAIN-SUFFIX,dydx.trade,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitrue.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,coinex.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,ascendex.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,whitebit.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,digifinex.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitpanda.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bit2me.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitso.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,mercadobitcoin.com.br,💰 加密货币"
+  - "DOMAIN-SUFFIX,metamask.io,💰 加密货币"
+  - "DOMAIN-SUFFIX,trustwallet.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,blockchain.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,debank.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,etherscan.io,💰 加密货币"
+  - "DOMAIN-SUFFIX,coingecko.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,coinmarketcap.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitcointalk.org,💰 加密货币"
+  - "DOMAIN-SUFFIX,btcc.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,aicoin.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,aicoin.cc,💰 加密货币"
+  - "DOMAIN-KEYWORD,btcc,💰 加密货币"
+  - "DOMAIN-KEYWORD,bitunix,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitunix.com,💰 加密货币"
+  - "DOMAIN-SUFFIX,bitunix.io,💰 加密货币"
   - "RULE-SET,ProxyGFWlist,🚀 节点选择"
   - "RULE-SET,ChinaDomain,🎯 全球直连"
   - "RULE-SET,ChinaCompanyIp,🎯 全球直连"
