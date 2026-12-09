@@ -25,6 +25,7 @@ function main(config, profileName) {
     "🤖 Claude": "sins_Claude.png",
     "🤖 OpenAI": "mini_OpenAI.png",
     "✨ Gemini": "sins_Gemini.png",
+    "Muse": "qure_Muse.png",
     "🐦 推特": "x_twitter.png",
     "🎵 TikTok": "qure_TikTok.png",
     "🎧 Spotify": "sins_Spotify.png",
