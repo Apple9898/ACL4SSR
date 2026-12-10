@@ -50,7 +50,7 @@ proxy-groups:
       - 🇰🇷 韩国节点
       - 🚀 手动切换
       - DIRECT
-  - name: Muse
+  - name: 🎨 Muse
     icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Muse.png
     type: select
     proxies:
@@ -563,7 +563,7 @@ rules:
   - "RULE-SET,ChinaMedia,🌏 国内媒体"
   - "RULE-SET,ProxyMedia,🌍 国外媒体"
   # ===== Muse（Meta AI，官网 muse.ai） =====
-  - "DOMAIN-SUFFIX,muse.ai,Muse"
+  - "DOMAIN-SUFFIX,muse.ai,🎨 Muse"
   # ===== 加密货币 / 交易所 / 钱包 =====
   - "DOMAIN-SUFFIX,binance.com,💰 加密货币"
   - "DOMAIN-SUFFIX,binance.us,💰 加密货币"
