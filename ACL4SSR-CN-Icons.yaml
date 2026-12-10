@@ -98,7 +98,7 @@ proxy-groups:
   type: select
   proxies: *id001
 - name: 🎨 Muse
-  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/muse.png
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/muse2.png
   type: select
   proxies:
   - 🚀 节点选择
