@@ -1,0 +1,866 @@
+proxy-groups:
+- name: 🚀 节点选择
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_Static.png
+  type: select
+  proxies:
+  - ♻️ 自动选择
+  - 🔯 故障转移
+  - 🔮 负载均衡
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇸🇬 狮城节点
+  - 🇯🇵 日本节点
+  - 🇺🇲 美国节点
+  - 🇰🇷 韩国节点
+  - 🚀 手动切换
+  - DIRECT
+- name: 🚀 手动切换
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_Available.png
+  type: select
+  include-all: true
+- name: ♻️ 自动选择
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Auto.png
+  type: url-test
+  include-all: true
+  url: https://www.apple.com/library/test/success.html
+  interval: 3600
+  tolerance: 80
+- name: 🔯 故障转移
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_ULB.png
+  type: fallback
+  proxies:
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇸🇬 狮城节点
+  - 🇯🇵 日本节点
+  - 🇺🇲 美国节点
+  - 🇰🇷 韩国节点
+  url: https://www.apple.com/library/test/success.html
+  interval: 3600
+  tolerance: 80
+- name: 🔮 负载均衡
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Round_Robin.png
+  type: load-balance
+  proxies:
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇸🇬 狮城节点
+  - 🇯🇵 日本节点
+  - 🇺🇲 美国节点
+  - 🇰🇷 韩国节点
+  url: https://www.apple.com/library/test/success.html
+  interval: 3600
+  tolerance: 80
+- name: 🇭🇰 香港节点
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_HK.png
+  type: url-test
+  include-all: true
+  filter: (港|HK|hk|Hong Kong|HongKong|hongkong)
+  url: https://www.apple.com/library/test/success.html
+  interval: 3600
+  tolerance: 80
+- name: 🇯🇵 日本节点
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_JP.png
+  type: url-test
+  include-all: true
+  filter: (日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan)
+  url: https://www.apple.com/library/test/success.html
+  interval: 3600
+  tolerance: 80
+- name: 🇺🇲 美国节点
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_US.png
+  type: url-test
+  include-all: true
+  filter: (美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States)
+  url: https://www.apple.com/library/test/success.html
+  interval: 3600
+  tolerance: 150
+- name: 🇨🇳 台湾节点
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_TW.png
+  type: url-test
+  include-all: true
+  filter: (台|新北|彰化|TW|Taiwan)
+  url: https://www.apple.com/library/test/success.html
+  interval: 3600
+  tolerance: 80
+- name: 🇸🇬 狮城节点
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_SG.png
+  type: url-test
+  include-all: true
+  filter: (新加坡|坡|狮城|SG|Singapore)
+  url: https://www.apple.com/library/test/success.html
+  interval: 3600
+  tolerance: 80
+- name: 🇰🇷 韩国节点
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_KR.png
+  type: url-test
+  include-all: true
+  filter: (KR|Korea|KOR|首尔|韩|韓)
+  url: https://www.apple.com/library/test/success.html
+  interval: 3600
+  tolerance: 80
+- name: 🤖 Ai平台
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_AI.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 💰 加密货币
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/btc.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇯🇵 日本节点
+  - 🇺🇲 美国节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🤖 Claude
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/sins_Claude.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🤖 OpenAI
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_OpenAI.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: ✨ Gemini
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/sins_Gemini.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🎨 Muse
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Muse.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🐦 推特
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/x_twitter.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🎵 TikTok
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_TikTok.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🎧 Spotify
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/sins_Spotify.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 📲 电报消息
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_Telegram.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: ▶️ 油管视频
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_YouTube.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🎥 奈飞视频
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_Netflix.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🏰 迪士尼
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Disney.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🔍 谷歌
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_Google.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: ☁️ Cloudflare
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Cloudflare.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🍎 苹果服务
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Apple.png
+  type: select
+  proxies:
+  - DIRECT
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+- name: 🍏 苹果国际
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Apple.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🌍 国外媒体
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_ForeignMedia.png
+  type: select
+  proxies:
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+  - 🚀 手动切换
+  - DIRECT
+- name: 🌏 国内媒体
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_China.png
+  type: select
+  proxies:
+  - DIRECT
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇸🇬 狮城节点
+  - 🇯🇵 日本节点
+  - 🚀 手动切换
+- name: 📺 巴哈姆特
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Bahamut.png
+  type: select
+  proxies:
+  - 🇨🇳 台湾节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 狮城节点
+  - 🇯🇵 日本节点
+  - 🇺🇲 美国节点
+  - 🇰🇷 韩国节点
+  - 🚀 手动切换
+  - DIRECT
+- name: 📺 哔哩哔哩
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_bilibili.png
+  type: select
+  proxies:
+  - 🎯 全球直连
+  - 🇨🇳 台湾节点
+  - 🇭🇰 香港节点
+- name: 📢 谷歌FCM
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_Google.png
+  type: select
+  proxies:
+  - DIRECT
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - 🚀 手动切换
+- name: Ⓜ️ 微软Bing
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_Bing.png
+  type: select
+  proxies:
+  - DIRECT
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - 🚀 手动切换
+- name: Ⓜ️ 微软云盘
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Microsoft.png
+  type: select
+  proxies:
+  - DIRECT
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - 🚀 手动切换
+- name: Ⓜ️ 微软服务
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Microsoft.png
+  type: select
+  proxies:
+  - DIRECT
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - 🚀 手动切换
+- name: 🎮 游戏平台
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Game.png
+  type: select
+  proxies:
+  - DIRECT
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - 🚀 手动切换
+- name: 🎶 网易音乐
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Music.png
+  type: select
+  proxies:
+  - DIRECT
+  - 🎯 全球直连
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - 🚀 手动切换
+- name: 🛑 广告拦截
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_AdBlack.png
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+- name: 🍃 应用净化
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Filter.png
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+- name: 🎯 全球直连
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_China.png
+  type: select
+  proxies:
+  - DIRECT
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇰🇷 韩国节点
+  - ♻️ 自动选择
+- name: 🐟 漏网之鱼
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Final.png
+  type: select
+  proxies:
+  - ♻️ 自动选择
+  - 🔯 故障转移
+  - 🔮 负载均衡
+  - 🇭🇰 香港节点
+  - 🇨🇳 台湾节点
+  - 🇸🇬 狮城节点
+  - 🇯🇵 日本节点
+  - 🇺🇲 美国节点
+  - 🇰🇷 韩国节点
+  - 🚀 手动切换
+  - DIRECT
+rule-providers:
+  LocalAreaNetwork:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
+    path: ./ruleset/LocalAreaNetwork.list
+    interval: 86400
+  UnBan:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/UnBan.list
+    path: ./ruleset/UnBan.list
+    interval: 86400
+  BanAD:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
+    path: ./ruleset/BanAD.list
+    interval: 86400
+  BanProgramAD:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
+    path: ./ruleset/BanProgramAD.list
+    interval: 86400
+  GoogleFCM:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/GoogleFCM.list
+    path: ./ruleset/GoogleFCM.list
+    interval: 86400
+  GoogleCN:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/GoogleCN.list
+    path: ./ruleset/GoogleCN.list
+    interval: 86400
+  SteamCN:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list
+    path: ./ruleset/SteamCN.list
+    interval: 86400
+  Bing:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Bing.list
+    path: ./ruleset/Bing.list
+    interval: 86400
+  OneDrive:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/OneDrive.list
+    path: ./ruleset/OneDrive.list
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list
+    path: ./ruleset/Microsoft.list
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list
+    path: ./ruleset/Apple.list
+    interval: 86400
+  AppleTV:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AppleTV.list
+    path: ./ruleset/AppleTV.list
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list
+    path: ./ruleset/Telegram.list
+    interval: 86400
+  AI:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list
+    path: ./ruleset/AI.list
+    interval: 86400
+  OpenAi:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list
+    path: ./ruleset/OpenAi.list
+    interval: 86400
+  Claude:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Claude.list
+    path: ./ruleset/Claude.list
+    interval: 86400
+  Gemini:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Gemini.list
+    path: ./ruleset/Gemini.list
+    interval: 86400
+  Twitter:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Twitter.list
+    path: ./ruleset/Twitter.list
+    interval: 86400
+  TikTok:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TikTok.list
+    path: ./ruleset/TikTok.list
+    interval: 86400
+  Spotify:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Spotify.list
+    path: ./ruleset/Spotify.list
+    interval: 86400
+  NetEaseMusic:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEaseMusic.list
+    path: ./ruleset/NetEaseMusic.list
+    interval: 86400
+  Epic:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Epic.list
+    path: ./ruleset/Epic.list
+    interval: 86400
+  Origin:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Origin.list
+    path: ./ruleset/Origin.list
+    interval: 86400
+  Sony:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sony.list
+    path: ./ruleset/Sony.list
+    interval: 86400
+  Steam:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Steam.list
+    path: ./ruleset/Steam.list
+    interval: 86400
+  Nintendo:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Nintendo.list
+    path: ./ruleset/Nintendo.list
+    interval: 86400
+  YouTube:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list
+    path: ./ruleset/YouTube.list
+    interval: 86400
+  Netflix:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Netflix.list
+    path: ./ruleset/Netflix.list
+    interval: 86400
+  Disney:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Disney.list
+    path: ./ruleset/Disney.list
+    interval: 86400
+  Google:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list
+    path: ./ruleset/Google.list
+    interval: 86400
+  Cloudflare:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Cloudflare.list
+    path: ./ruleset/Cloudflare.list
+    interval: 86400
+  Bahamut:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bahamut.list
+    path: ./ruleset/Bahamut.list
+    interval: 86400
+  BilibiliHMT:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/BilibiliHMT.list
+    path: ./ruleset/BilibiliHMT.list
+    interval: 86400
+  Bilibili:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bilibili.list
+    path: ./ruleset/Bilibili.list
+    interval: 86400
+  ChinaMedia:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaMedia.list
+    path: ./ruleset/ChinaMedia.list
+    interval: 86400
+  ProxyMedia:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list
+    path: ./ruleset/ProxyMedia.list
+    interval: 86400
+  ProxyGFWlist:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyGFWlist.list
+    path: ./ruleset/ProxyGFWlist.list
+    interval: 86400
+  ChinaDomain:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list
+    path: ./ruleset/ChinaDomain.list
+    interval: 86400
+  ChinaCompanyIp:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list
+    path: ./ruleset/ChinaCompanyIp.list
+    interval: 86400
+  Download:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list
+    path: ./ruleset/Download.list
+    interval: 86400
+  Cryptocurrency:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Cryptocurrency/Cryptocurrency.yaml
+    path: ./ruleset/Cryptocurrency.list
+    interval: 86400
+  Adult:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Adult/Adult.list
+    path: ./ruleset/Adult.list
+    interval: 86400
+rules:
+- DOMAIN-SUFFIX,cloudflare.com,☁️ Cloudflare
+- DOMAIN-SUFFIX,workers.dev,☁️ Cloudflare
+- DOMAIN-SUFFIX,cfargotunnel.com,☁️ Cloudflare
+- DOMAIN-SUFFIX,pagecdn.io,☁️ Cloudflare
+- DOMAIN-SUFFIX,cloudflareinsights.com,☁️ Cloudflare
+- RULE-SET,LocalAreaNetwork,🎯 全球直连
+- RULE-SET,UnBan,🎯 全球直连
+- RULE-SET,BanAD,🛑 广告拦截
+- RULE-SET,BanProgramAD,🍃 应用净化
+- RULE-SET,GoogleFCM,📢 谷歌FCM
+- RULE-SET,GoogleCN,🎯 全球直连
+- RULE-SET,SteamCN,🎯 全球直连
+- RULE-SET,Bing,Ⓜ️ 微软Bing
+- RULE-SET,OneDrive,Ⓜ️ 微软云盘
+- RULE-SET,Microsoft,Ⓜ️ 微软服务
+- RULE-SET,Apple,🍎 苹果服务
+- RULE-SET,AppleTV,🍏 苹果国际
+- RULE-SET,Telegram,📲 电报消息
+- RULE-SET,AI,🤖 Ai平台
+- RULE-SET,OpenAi,🤖 Ai平台
+- DOMAIN-SUFFIX,x.ai,🤖 Ai平台
+- DOMAIN-SUFFIX,grok.x.ai,🤖 Ai平台
+- DOMAIN-KEYWORD,grok,🤖 Ai平台
+- RULE-SET,Claude,🤖 Claude
+- RULE-SET,OpenAi,🤖 OpenAI
+- RULE-SET,Gemini,✨ Gemini
+- DOMAIN-SUFFIX,muse.ai,🎨 Muse
+- RULE-SET,Twitter,🐦 推特
+- RULE-SET,TikTok,🎵 TikTok
+- RULE-SET,Spotify,🎧 Spotify
+- RULE-SET,NetEaseMusic,🎶 网易音乐
+- RULE-SET,Epic,🎮 游戏平台
+- RULE-SET,Origin,🎮 游戏平台
+- RULE-SET,Sony,🎮 游戏平台
+- RULE-SET,Steam,🎮 游戏平台
+- RULE-SET,Nintendo,🎮 游戏平台
+- RULE-SET,YouTube,▶️ 油管视频
+- RULE-SET,Netflix,🎥 奈飞视频
+- RULE-SET,Disney,🏰 迪士尼
+- RULE-SET,Google,🔍 谷歌
+- RULE-SET,Cloudflare,☁️ Cloudflare
+- RULE-SET,Bahamut,📺 巴哈姆特
+- RULE-SET,BilibiliHMT,📺 哔哩哔哩
+- RULE-SET,Bilibili,📺 哔哩哔哩
+- RULE-SET,ChinaMedia,🌏 国内媒体
+- RULE-SET,ProxyMedia,🌍 国外媒体
+- DOMAIN-SUFFIX,binance.com,💰 加密货币
+- DOMAIN-SUFFIX,binance.us,💰 加密货币
+- DOMAIN-SUFFIX,binance.org,💰 加密货币
+- DOMAIN-SUFFIX,binancezh.cc,💰 加密货币
+- DOMAIN-SUFFIX,bnappzh.com,💰 加密货币
+- DOMAIN-SUFFIX,bnappzh.co,💰 加密货币
+- DOMAIN-SUFFIX,bnbstatic.com,💰 加密货币
+- DOMAIN-SUFFIX,bntrace.com,💰 加密货币
+- DOMAIN-SUFFIX,okx.com,💰 加密货币
+- DOMAIN-SUFFIX,okex.com,💰 加密货币
+- DOMAIN-SUFFIX,bybit.com,💰 加密货币
+- DOMAIN-SUFFIX,bybit.me,💰 加密货币
+- DOMAIN-SUFFIX,bybit.uk,💰 加密货币
+- DOMAIN-SUFFIX,gate.io,💰 加密货币
+- DOMAIN-SUFFIX,coinbase.com,💰 加密货币
+- DOMAIN-SUFFIX,coinbase.us,💰 加密货币
+- DOMAIN-SUFFIX,kraken.com,💰 加密货币
+- DOMAIN-SUFFIX,kucoin.com,💰 加密货币
+- DOMAIN-SUFFIX,bitfinex.com,💰 加密货币
+- DOMAIN-SUFFIX,bitstamp.net,💰 加密货币
+- DOMAIN-SUFFIX,bitmex.com,💰 加密货币
+- DOMAIN-SUFFIX,htx.com,💰 加密货币
+- DOMAIN-SUFFIX,htx.me,💰 加密货币
+- DOMAIN-SUFFIX,huobi.com,💰 加密货币
+- DOMAIN-SUFFIX,huobi.me,💰 加密货币
+- DOMAIN-SUFFIX,bitget.com,💰 加密货币
+- DOMAIN-SUFFIX,bitget.global,💰 加密货币
+- DOMAIN-SUFFIX,bitget.im,💰 加密货币
+- DOMAIN-SUFFIX,mexc.com,💰 加密货币
+- DOMAIN-SUFFIX,mexc.global,💰 加密货币
+- DOMAIN-SUFFIX,mexc.io,💰 加密货币
+- DOMAIN-SUFFIX,bingx.com,💰 加密货币
+- DOMAIN-SUFFIX,bingx.net,💰 加密货币
+- DOMAIN-SUFFIX,bitmart.com,💰 加密货币
+- DOMAIN-SUFFIX,phemex.com,💰 加密货币
+- DOMAIN-SUFFIX,deribit.com,💰 加密货币
+- DOMAIN-SUFFIX,crypto.com,💰 加密货币
+- DOMAIN-SUFFIX,gemini.com,💰 加密货币
+- DOMAIN-SUFFIX,bitflyer.com,💰 加密货币
+- DOMAIN-SUFFIX,bitbank.cc,💰 加密货币
+- DOMAIN-SUFFIX,coincheck.com,💰 加密货币
+- DOMAIN-SUFFIX,upbit.com,💰 加密货币
+- DOMAIN-SUFFIX,bithumb.com,💰 加密货币
+- DOMAIN-SUFFIX,korbit.co.kr,💰 加密货币
+- DOMAIN-SUFFIX,coinone.co.kr,💰 加密货币
+- DOMAIN-SUFFIX,zb.com,💰 加密货币
+- DOMAIN-SUFFIX,aex.com,💰 加密货币
+- DOMAIN-SUFFIX,bibox.com,💰 加密货币
+- DOMAIN-SUFFIX,liquid.com,💰 加密货币
+- DOMAIN-SUFFIX,poloniex.com,💰 加密货币
+- DOMAIN-SUFFIX,ftx.com,💰 加密货币
+- DOMAIN-SUFFIX,okcoin.com,💰 加密货币
+- DOMAIN-SUFFIX,coinw.com,💰 加密货币
+- DOMAIN-SUFFIX,lbank.com,💰 加密货币
+- DOMAIN-SUFFIX,xt.com,💰 加密货币
+- DOMAIN-SUFFIX,woo.network,💰 加密货币
+- DOMAIN-SUFFIX,dydx.exchange,💰 加密货币
+- DOMAIN-SUFFIX,dydx.trade,💰 加密货币
+- DOMAIN-SUFFIX,bitrue.com,💰 加密货币
+- DOMAIN-SUFFIX,coinex.com,💰 加密货币
+- DOMAIN-SUFFIX,ascendex.com,💰 加密货币
+- DOMAIN-SUFFIX,whitebit.com,💰 加密货币
+- DOMAIN-SUFFIX,digifinex.com,💰 加密货币
+- DOMAIN-SUFFIX,bitpanda.com,💰 加密货币
+- DOMAIN-SUFFIX,bit2me.com,💰 加密货币
+- DOMAIN-SUFFIX,bitso.com,💰 加密货币
+- DOMAIN-SUFFIX,mercadobitcoin.com.br,💰 加密货币
+- DOMAIN-SUFFIX,metamask.io,💰 加密货币
+- DOMAIN-SUFFIX,trustwallet.com,💰 加密货币
+- DOMAIN-SUFFIX,blockchain.com,💰 加密货币
+- DOMAIN-SUFFIX,debank.com,💰 加密货币
+- DOMAIN-SUFFIX,etherscan.io,💰 加密货币
+- DOMAIN-SUFFIX,coingecko.com,💰 加密货币
+- DOMAIN-SUFFIX,coinmarketcap.com,💰 加密货币
+- DOMAIN-SUFFIX,bitcointalk.org,💰 加密货币
+- DOMAIN-SUFFIX,btcc.com,💰 加密货币
+- DOMAIN-KEYWORD,btcc,💰 加密货币
+- DOMAIN-SUFFIX,aicoin.com,💰 加密货币
+- DOMAIN-SUFFIX,aicoin.cc,💰 加密货币
+- RULE-SET,ProxyGFWlist,🚀 节点选择
+- RULE-SET,ChinaDomain,🎯 全球直连
+- RULE-SET,ChinaCompanyIp,🎯 全球直连
+- RULE-SET,Download,🎯 全球直连
+- GEOIP,CN,🎯 全球直连
+- RULE-SET,Cryptocurrency,💰 加密货币
+- DOMAIN-KEYWORD,bitunix,💰 加密货币
+- DOMAIN-SUFFIX,bitunix.com,💰 加密货币
+- DOMAIN-SUFFIX,bitunix.io,💰 加密货币
+- RULE-SET,Adult,🚀 节点选择
+- MATCH,🚀 节点选择
