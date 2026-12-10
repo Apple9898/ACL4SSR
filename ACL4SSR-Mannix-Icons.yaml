@@ -164,8 +164,8 @@ proxy-groups:
   - ♻️ 自动选择
   - 🚀 手动切换
   - DIRECT
-- name: 🎨 Muse
-  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/muse2.png
+- name: Muse
+  icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/muse3.png
   type: select
   proxies:
   - 🇸🇬 狮城节点
@@ -754,7 +754,7 @@ rules:
 - RULE-SET,Claude,🤖 Claude
 - RULE-SET,OpenAi,🤖 OpenAI
 - RULE-SET,Gemini,✨ Gemini
-- DOMAIN-SUFFIX,muse.ai,🎨 Muse
+- DOMAIN-SUFFIX,muse.ai,Muse
 - RULE-SET,Twitter,🐦 推特
 - RULE-SET,TikTok,🎵 TikTok
 - RULE-SET,Spotify,🎧 Spotify
