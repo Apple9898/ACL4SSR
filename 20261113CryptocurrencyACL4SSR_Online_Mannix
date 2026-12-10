@@ -43,7 +43,7 @@ ruleset=🤖 OpenAI,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Cla
 ruleset=✨ Gemini,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Gemini.list
 
 ; ===== Muse (Meta AI) —— 官网 muse.ai，含 auth.muse.ai =====
-ruleset=Muse,[]DOMAIN-SUFFIX,muse.ai
+ruleset=👻 Muse,[]DOMAIN-SUFFIX,muse.ai
 
 ruleset=🐦 推特,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Twitter.list
 ruleset=🎵 TikTok,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TikTok.list
@@ -216,7 +216,7 @@ custom_proxy_group=🤖 OpenAI`select`[]🇸🇬 狮城节点`[]🇺🇲 美国�
 custom_proxy_group=✨ Gemini`select`[]🇸🇬 狮城节点`[]🇺🇲 美国节点`[]🇯🇵 日本节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇰🇷 韩国节点`[]♻️ 自动选择`[]🚀 手动切换`[]DIRECT
 
 ; ========== Muse（Meta AI） ==========
-custom_proxy_group=Muse`select`[]🇸🇬 狮城节点`[]🇺🇲 美国节点`[]🇯🇵 日本节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇰🇷 韩国节点`[]♻️ 自动选择`[]🚀 手动切换`[]DIRECT
+custom_proxy_group=👻 Muse`select`[]🇸🇬 狮城节点`[]🇺🇲 美国节点`[]🇯🇵 日本节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇰🇷 韩国节点`[]♻️ 自动选择`[]🚀 手动切换`[]DIRECT
 custom_proxy_group=🐦 推特`select`[]🇸🇬 狮城节点`[]🇺🇲 美国节点`[]🇯🇵 日本节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇰🇷 韩国节点`[]♻️ 自动选择`[]🚀 手动切换`[]DIRECT
 custom_proxy_group=🎵 TikTok`select`[]🇸🇬 狮城节点`[]🇺🇲 美国节点`[]🇯🇵 日本节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇰🇷 韩国节点`[]♻️ 自动选择`[]🚀 手动切换`[]DIRECT
 custom_proxy_group=🎧 Spotify`select`[]🇸🇬 狮城节点`[]🇺🇲 美国节点`[]🇯🇵 日本节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇰🇷 韩国节点`[]♻️ 自动选择`[]🚀 手动切换`[]DIRECT
