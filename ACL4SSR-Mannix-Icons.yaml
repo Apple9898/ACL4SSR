@@ -23,7 +23,7 @@ proxy-groups:
   type: url-test
   include-all: true
   url: https://www.apple.com/library/test/success.html
-  interval: 3600
+  interval: 21600
   tolerance: 80
 - name: 🔯 故障转移
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_ULB.png
@@ -36,7 +36,7 @@ proxy-groups:
   - 🇺🇲 美国节点
   - 🇰🇷 韩国节点
   url: https://www.apple.com/library/test/success.html
-  interval: 3600
+  interval: 21600
   tolerance: 80
 - name: 🔮 负载均衡
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Round_Robin.png
@@ -49,7 +49,7 @@ proxy-groups:
   - 🇺🇲 美国节点
   - 🇰🇷 韩国节点
   url: https://www.apple.com/library/test/success.html
-  interval: 3600
+  interval: 21600
   tolerance: 80
 - name: 🇭🇰 香港节点
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_HK.png
@@ -57,7 +57,7 @@ proxy-groups:
   include-all: true
   filter: (港|HK|hk|Hong Kong|HongKong|hongkong)
   url: https://www.apple.com/library/test/success.html
-  interval: 3600
+  interval: 21600
   tolerance: 80
 - name: 🇯🇵 日本节点
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_JP.png
@@ -65,7 +65,7 @@ proxy-groups:
   include-all: true
   filter: (日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan)
   url: https://www.apple.com/library/test/success.html
-  interval: 3600
+  interval: 21600
   tolerance: 80
 - name: 🇺🇲 美国节点
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_US.png
@@ -73,7 +73,7 @@ proxy-groups:
   include-all: true
   filter: (美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States)
   url: https://www.apple.com/library/test/success.html
-  interval: 3600
+  interval: 21600
   tolerance: 150
 - name: 🇨🇳 台湾节点
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_TW.png
@@ -81,7 +81,7 @@ proxy-groups:
   include-all: true
   filter: (台|新北|彰化|TW|Taiwan)
   url: https://www.apple.com/library/test/success.html
-  interval: 3600
+  interval: 21600
   tolerance: 80
 - name: 🇸🇬 狮城节点
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_SG.png
@@ -89,7 +89,7 @@ proxy-groups:
   include-all: true
   filter: (新加坡|坡|狮城|SG|Singapore)
   url: https://www.apple.com/library/test/success.html
-  interval: 3600
+  interval: 21600
   tolerance: 80
 - name: 🇰🇷 韩国节点
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_KR.png
@@ -97,7 +97,7 @@ proxy-groups:
   include-all: true
   filter: (KR|Korea|KOR|首尔|韩|韓)
   url: https://www.apple.com/library/test/success.html
-  interval: 3600
+  interval: 21600
   tolerance: 80
 - name: 🤖 Ai平台
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_AI.png
