@@ -179,6 +179,10 @@ ruleset=🎯 全球直连,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/mast
 ruleset=🎯 全球直连,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list
 ruleset=🎯 全球直连,[]GEOIP,CN
 
+; 中国网络可直连的加密货币站
+ruleset=🎯 全球直连,[]DOMAIN-SUFFIX,weex.com
+
+
 ; 加密货币
 ruleset=💰 加密货币,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Cryptocurrency/Cryptocurrency.yaml
 ruleset=💰 加密货币,[]DOMAIN-KEYWORD,bitunix
