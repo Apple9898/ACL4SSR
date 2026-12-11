@@ -858,6 +858,7 @@ rules:
 - RULE-SET,ChinaCompanyIp,🎯 全球直连
 - RULE-SET,Download,🎯 全球直连
 - GEOIP,CN,🎯 全球直连
+- DOMAIN-SUFFIX,weex.com,🎯 全球直连
 - RULE-SET,Cryptocurrency,💰 加密货币
 - DOMAIN-KEYWORD,bitunix,💰 加密货币
 - DOMAIN-SUFFIX,bitunix.com,💰 加密货币
