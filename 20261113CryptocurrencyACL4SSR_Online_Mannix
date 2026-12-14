@@ -180,7 +180,6 @@ ruleset=🎯 全球直连,[]GEOIP,CN
 
 ; 中国网络可直连的加密货币站
 ruleset=🎯 全球直连,[]DOMAIN-SUFFIX,weex.com
-ruleset=🎯 全球直连,[]DOMAIN-SUFFIX,bestcf.fxxk.dedyn.io
 
 
 ; 加密货币
