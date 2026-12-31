@@ -199,7 +199,7 @@ custom_proxy_group=🚀 节点选择`select`[]♻️ 自动选择`[]🔯 故障�
 ; ========== 2. 基础组 ==========
 custom_proxy_group=🚀 手动切换`select`.*
 custom_proxy_group=♻️ 自动选择`url-test`.*`https://www.apple.com/library/test/success.html`600,,80
-custom_proxy_group=🔯 故障转移`fallback`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇸🇬 狮城节点`[]🇯🇵 日本节点`[]🇺🇲 美国节点`[]🇰🇷 韩国节点`https://www.apple.com/library/test/success.html`600,,80
+custom_proxy_group=🔯 故障转移`fallback`[]🇸🇬 狮城节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇯🇵 日本节点`[]🇺🇲 美国节点`[]🇰🇷 韩国节点`https://www.apple.com/library/test/success.html`600,,80
 custom_proxy_group=🔮 负载均衡`load-balance`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇸🇬 狮城节点`[]🇯🇵 日本节点`[]🇺🇲 美国节点`[]🇰🇷 韩国节点`https://www.apple.com/library/test/success.html`600,,80
 
 ; ========== 3. 地区节点组 ==========
