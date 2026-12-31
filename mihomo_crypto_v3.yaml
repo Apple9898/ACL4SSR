@@ -1276,7 +1276,7 @@ proxy-groups:
   - 🚀 手动切换
   - 🐟 漏网之鱼
   url: https://www.apple.com/library/test/success.html
-  interval: 3600
+  interval: 600
   tolerance: 150
 - name: 🚀 手动切换
   type: select
@@ -1287,19 +1287,19 @@ proxy-groups:
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Auto.png
   include-all: true
   url: https://www.gstatic.com/generate_204
-  interval: 3600
+  interval: 600
 - name: 🔯 故障转移
   type: fallback
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_ULB.png
   proxies:
-  - 🇭🇰 香港节点
-  - 🇹🇼 台湾节点
   - 🇸🇬 狮城节点
   - 🇯🇵 日本节点
-  - 🇺🇸 美国节点
   - 🇰🇷 韩国节点
+  - 🇭🇰 香港节点
+  - 🇺🇸 美国节点
+  - 🇹🇼 台湾节点
   url: https://www.gstatic.com/generate_204
-  interval: 3600
+  interval: 600
 - name: 🔮 负载均衡
   type: load-balance
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/qure_Round_Robin.png
@@ -1311,49 +1311,49 @@ proxy-groups:
   - 🇺🇸 美国节点
   - 🇰🇷 韩国节点
   url: https://www.gstatic.com/generate_204
-  interval: 3600
+  interval: 600
 - name: 🇭🇰 香港节点
   type: url-test
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_HK.png
   include-all: true
   filter: (?i)HK|香港|港
   url: https://www.gstatic.com/generate_204
-  interval: 3600
+  interval: 600
 - name: 🇹🇼 台湾节点
   type: url-test
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_TW.png
   include-all: true
   filter: (?i)TW|台湾|台
   url: https://www.gstatic.com/generate_204
-  interval: 3600
+  interval: 600
 - name: 🇸🇬 狮城节点
   type: url-test
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_SG.png
   include-all: true
   filter: (?i)SG|新加坡|狮城
   url: https://www.gstatic.com/generate_204
-  interval: 3600
+  interval: 600
 - name: 🇯🇵 日本节点
   type: url-test
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_JP.png
   include-all: true
   filter: (?i)JP|日本
   url: https://www.gstatic.com/generate_204
-  interval: 3600
+  interval: 600
 - name: 🇺🇸 美国节点
   type: url-test
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_US.png
   include-all: true
   filter: (?i)US|美国
   url: https://www.gstatic.com/generate_204
-  interval: 3600
+  interval: 600
 - name: 🇰🇷 韩国节点
   type: url-test
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/mini_KR.png
   include-all: true
   filter: (?i)KR|韩国
   url: https://www.gstatic.com/generate_204
-  interval: 3600
+  interval: 600
 - name: 💰 数字货币
   type: select
   icon: https://testingcf.jsdelivr.net/gh/Apple9898/ACL4SSR@main/icons/btc.png
@@ -1649,7 +1649,7 @@ proxy-groups:
   - 🇰🇷 韩国节点
   - 🚀 手动切换
   url: https://www.apple.com/library/test/success.html
-  interval: 3600
+  interval: 600
   tolerance: 150
 rules:
 - GEOSITE,private,🎯 全球直连
